@@ -1,0 +1,12 @@
+path: E:\数据要素\HydroVision (2)\HydroVision\datasets\floating_objects
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: domestic_waste
+  1: branches_leaves
+  2: unknown_float
+  3: aquatic_weeds
+  4: plastic_waste
+  5: industrial_waste

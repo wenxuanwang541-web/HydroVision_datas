@@ -1,0 +1,6 @@
+plastic_waste
+domestic_waste
+branches_leaves
+unknown_float
+industrial_waste
+aquatic_weeds
